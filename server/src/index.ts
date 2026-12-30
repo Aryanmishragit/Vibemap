@@ -1,5 +1,6 @@
 import 'dotenv/config';
 import http from 'node:http';
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import { Server as SocketIOServer } from 'socket.io';
@@ -50,8 +51,15 @@ async function bootstrap() {
   app.use('/api/auth', createAuthRouter(store));
   app.use('/api/spots', createSpotsRouter(store, io, ML_SERVICE_URL));
 
-  app.use((_req, res) => {
+  app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'API route not found' });
+  });
+
+  // In production the built web app is served from the same origin as the API.
+  const clientDist = fileURLToPath(new URL('../../client/dist', import.meta.url));
+  app.use(express.static(clientDist));
+  app.get('*', (_req, res) => {
+    res.sendFile('index.html', { root: clientDist });
   });
 
   io.on('connection', (socket) => {

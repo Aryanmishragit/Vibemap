@@ -4,6 +4,7 @@
   "private": true,
   "description": "VibeMap - Aesthetic Spot & Hangout Radar (Full-Stack MVP)",
   "scripts": {
+    "postinstall": "npm --prefix server ci --include=dev && npm --prefix client ci --include=dev",
     "dev:server": "npm --prefix server run dev",
     "dev:client": "npm --prefix client run dev",
     "build:client": "npm --prefix client run build",
