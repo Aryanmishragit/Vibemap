@@ -1,0 +1,75 @@
+import 'dotenv/config';
+import http from 'node:http';
+import express from 'express';
+import cors from 'cors';
+import { Server as SocketIOServer } from 'socket.io';
+import { createStore } from './db/index.js';
+import { createAuthRouter } from './routes/auth.js';
+import { createSpotsRouter } from './routes/spots.js';
+
+const PORT = Number(process.env.PORT || 4000);
+const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5173';
+const DATABASE_URL = process.env.DATABASE_URL;
+const ML_SERVICE_URL = process.env.ML_SERVICE_URL;
+
+async function bootstrap() {
+  const store = await createStore(DATABASE_URL);
+  const app = express();
+  const server = http.createServer(app);
+
+  const allowedOrigins = CLIENT_ORIGIN.split(',')
+    .map((o) => o.trim())
+    .filter(Boolean);
+
+  const io = new SocketIOServer(server, {
+    cors: {
+      origin: allowedOrigins.length > 0 ? allowedOrigins : '*',
+      methods: ['GET', 'POST', 'DELETE'],
+    },
+  });
+
+  app.use(
+    cors({
+      origin: allowedOrigins.length > 0 ? allowedOrigins : true,
+      credentials: true,
+    })
+  );
+  app.use(express.json({ limit: '1mb' }));
+
+  app.get('/api/health', (_req, res) => {
+    res.json({
+      status: 'ok',
+      service: 'VibeMap API',
+      storage_mode: store.mode,
+      ml_enabled: Boolean(ML_SERVICE_URL),
+      online_explorers: io.engine.clientsCount,
+      timestamp: new Date().toISOString(),
+    });
+  });
+
+  app.use('/api/auth', createAuthRouter(store));
+  app.use('/api/spots', createSpotsRouter(store, io, ML_SERVICE_URL));
+
+  app.use((_req, res) => {
+    res.status(404).json({ error: 'API route not found' });
+  });
+
+  io.on('connection', (socket) => {
+    io.emit('radar:count', { online: io.engine.clientsCount });
+
+    socket.on('disconnect', () => {
+      io.emit('radar:count', { online: io.engine.clientsCount });
+    });
+  });
+
+  server.listen(PORT, () => {
+    console.log(
+      `[VibeMap] Server live at http://localhost:${PORT} (storage: ${store.mode.toUpperCase()})`
+    );
+  });
+}
+
+bootstrap().catch((err) => {
+  console.error('[VibeMap] Failed to start server:', err);
+  process.exit(1);
+});

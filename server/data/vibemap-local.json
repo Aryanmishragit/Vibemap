@@ -1,0 +1,322 @@
+{
+  "users": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "username": "aarav.vibes",
+      "email": "aarav@vibemap.demo",
+      "password_hash": "$2a$10$vzE48pu.80.biF8/W0YTauspSiN6IRPMhkougWdc63bC7QZYlmZ0G",
+      "created_at": "2026-12-14T12:32:28.444Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "username": "meera.lens",
+      "email": "meera@vibemap.demo",
+      "password_hash": "$2a$10$37dYH18DhQP3UQX8cSIplud6ZblVy6SJAuY62rSzygf8aNQM8919e",
+      "created_at": "2026-12-16T12:32:28.444Z"
+    },
+    {
+      "id": "c37dace1-59af-4004-a0b4-072990c5ed1c",
+      "username": "aryan",
+      "email": "solutioninfinite4u@gmail.com",
+      "password_hash": "$2a$10$KnkTRKZ4kzCkVCiu.5xF9.Xc/yNzs52GIU1C.6CAZ30EXETSaEure",
+      "created_at": "2026-12-26T13:36:53.700Z"
+    }
+  ],
+  "spots": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "Jewel of Navi Mumbai",
+      "description": "Palm-lined sunset loop with reflection water, cool breeze, and zero entry fee. Peak golden hour magic.",
+      "vibe_tags": [
+        "sunset",
+        "photo-op",
+        "broke-friendly"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0181,
+      "lng": 73.0124,
+      "vibe_score": 94,
+      "created_at": "2026-12-18T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111102",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Seawoods Lake Promenade",
+      "description": "Quiet benches, calm skyline reflections, and low-key evening walk energy right near Seawoods.",
+      "vibe_tags": [
+        "sunset",
+        "broke-friendly",
+        "photo-op"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0209,
+      "lng": 73.0176,
+      "vibe_score": 88,
+      "created_at": "2026-12-19T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111103",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "Vashi Mini Seashore",
+      "description": "Open waterfront deck facing the distant Mumbai skyline. Ideal for late-night chai runs and deep talks.",
+      "vibe_tags": [
+        "late-night",
+        "sunset",
+        "broke-friendly"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0764,
+      "lng": 72.9896,
+      "vibe_score": 87,
+      "created_at": "2026-12-20T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111104",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Blue Tokai — Palm Beach Corner",
+      "description": "Dark wood tables, strong Wi-Fi, lo-fi playlists, and cold brew built for late assignment sprints.",
+      "vibe_tags": [
+        "study",
+        "cafe",
+        "photo-op"
+      ],
+      "price_tier": "Mid",
+      "lat": 19.0637,
+      "lng": 73.0152,
+      "vibe_score": 84,
+      "created_at": "2026-12-20T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111105",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "Parsik Hill Viewpoint",
+      "description": "Elevated ridge overlooking the entire Navi Mumbai grid. Unreal violet-sky frames right after dusk.",
+      "vibe_tags": [
+        "sunset",
+        "photo-op",
+        "late-night"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0352,
+      "lng": 73.0319,
+      "vibe_score": 92,
+      "created_at": "2026-12-21T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111106",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "Nerul Late-Night Tapri",
+      "description": "Crisp bun maska, cutting chai, and post-lecture squad debates under warm sodium streetlamps.",
+      "vibe_tags": [
+        "late-night",
+        "broke-friendly",
+        "cafe"
+      ],
+      "price_tier": "Low",
+      "lat": 19.0338,
+      "lng": 73.0171,
+      "vibe_score": 85,
+      "created_at": "2026-12-21T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111107",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Kharghar Central Park Steps",
+      "description": "Wide amphitheatre stairs, leafy reading corners, and crisp evening wind far from city honking.",
+      "vibe_tags": [
+        "study",
+        "sunset",
+        "broke-friendly"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0472,
+      "lng": 73.0653,
+      "vibe_score": 99,
+      "created_at": "2026-12-22T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111108",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Palm Beach Mangrove Deck",
+      "description": "Minimalist boardwalk tucked by the creek—super quiet weekday mornings for journaling or solo coffee.",
+      "vibe_tags": [
+        "study",
+        "broke-friendly",
+        "photo-op"
+      ],
+      "price_tier": "Free",
+      "lat": 19.0419,
+      "lng": 73.0058,
+      "vibe_score": 84,
+      "created_at": "2026-12-23T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111109",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "DY Patil Campus Brew Spot",
+      "description": "Student hangout pocket for iced lattes, group project slides, and loud Spotify queue battles.",
+      "vibe_tags": [
+        "study",
+        "cafe",
+        "broke-friendly"
+      ],
+      "price_tier": "Low",
+      "lat": 19.0436,
+      "lng": 73.0258,
+      "vibe_score": 82,
+      "created_at": "2026-12-23T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111110",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Marine Drive Tetrapods",
+      "description": "The OG Queen’s Necklace horizon. Crashing waves, amber arc reflection, and midnight breeze therapy.",
+      "vibe_tags": [
+        "sunset",
+        "late-night",
+        "broke-friendly",
+        "photo-op"
+      ],
+      "price_tier": "Free",
+      "lat": 18.9432,
+      "lng": 72.8235,
+      "vibe_score": 96,
+      "created_at": "2026-12-17T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "created_by": "00000000-0000-4000-8000-000000000001",
+      "name": "Carter Road Promenade",
+      "description": "Golden-hour Bandra coastal strip with iced coffees, acoustic buskers, and unbeatable street energy.",
+      "vibe_tags": [
+        "sunset",
+        "cafe",
+        "photo-op",
+        "late-night"
+      ],
+      "price_tier": "Low",
+      "lat": 19.0695,
+      "lng": 72.8221,
+      "vibe_score": 91,
+      "created_at": "2026-12-18T12:32:28.444Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111112",
+      "created_by": "00000000-0000-4000-8000-000000000002",
+      "name": "Kala Ghoda Reading Roost",
+      "description": "Warm amber corners, vintage arches, and calm laptop-friendly energy tucked in South Mumbai.",
+      "vibe_tags": [
+        "study",
+        "cafe",
+        "photo-op"
+      ],
+      "price_tier": "Mid",
+      "lat": 18.9281,
+      "lng": 72.8321,
+      "vibe_score": 89,
+      "created_at": "2026-12-19T12:32:28.444Z"
+    }
+  ],
+  "checkins": [
+    {
+      "id": "22222222-2222-4222-8222-222222222201",
+      "spot_id": "11111111-1111-4111-8111-111111111101",
+      "user_id": "00000000-0000-4000-8000-000000000002",
+      "crowd_status": "peak",
+      "note": "Pink-gold sky hitting the lake right now — zero filter needed!",
+      "created_at": "2026-12-26T12:14:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222202",
+      "spot_id": "11111111-1111-4111-8111-111111111102",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "crowd_status": "chill",
+      "note": "Super breezy, plenty of empty benches near the south edge.",
+      "created_at": "2026-12-26T11:50:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222203",
+      "spot_id": "11111111-1111-4111-8111-111111111104",
+      "user_id": "00000000-0000-4000-8000-000000000002",
+      "crowd_status": "moderate",
+      "note": "Two window power sockets open and lo-fi playlist is hitting.",
+      "created_at": "2026-12-26T11:57:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222204",
+      "spot_id": "11111111-1111-4111-8111-111111111105",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "crowd_status": "chill",
+      "note": "Cool fog rolling over the ridge. Bring headphones.",
+      "created_at": "2026-12-26T11:02:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222205",
+      "spot_id": "11111111-1111-4111-8111-111111111106",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "crowd_status": "peak",
+      "note": "Fresh batch of ginger chai + bun maska just landed.",
+      "created_at": "2026-12-26T12:08:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222206",
+      "spot_id": "11111111-1111-4111-8111-111111111110",
+      "user_id": "00000000-0000-4000-8000-000000000002",
+      "crowd_status": "peak",
+      "note": "High tide spray and unreal twilight glow across the arc!",
+      "created_at": "2026-12-26T12:17:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222207",
+      "spot_id": "11111111-1111-4111-8111-111111111111",
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "crowd_status": "moderate",
+      "note": "Acoustic duo jamming near the north end.",
+      "created_at": "2026-12-26T11:37:28.444Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222208",
+      "spot_id": "11111111-1111-4111-8111-111111111112",
+      "user_id": "00000000-0000-4000-8000-000000000002",
+      "crowd_status": "chill",
+      "note": "Peaceful afternoon lighting and fresh pour-over.",
+      "created_at": "2026-12-26T11:24:28.444Z"
+    },
+    {
+      "id": "8bbde359-f64f-40df-86e3-25c206b103b1",
+      "spot_id": "11111111-1111-4111-8111-111111111104",
+      "user_id": "c37dace1-59af-4004-a0b4-072990c5ed1c",
+      "username": "aryan",
+      "crowd_status": "moderate",
+      "note": "smooth vibes coming",
+      "created_at": "2026-12-26T13:37:04.651Z"
+    },
+    {
+      "id": "b2fc9f7c-8e55-45c4-9f85-a735656b6915",
+      "spot_id": "11111111-1111-4111-8111-111111111107",
+      "user_id": "c37dace1-59af-4004-a0b4-072990c5ed1c",
+      "username": "aryan",
+      "crowd_status": "peak",
+      "note": null,
+      "created_at": "2026-12-26T13:38:34.283Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "spot_id": "11111111-1111-4111-8111-111111111101",
+      "created_at": "2026-12-26T10:32:28.444Z"
+    },
+    {
+      "user_id": "00000000-0000-4000-8000-000000000001",
+      "spot_id": "11111111-1111-4111-8111-111111111110",
+      "created_at": "2026-12-26T08:32:28.444Z"
+    },
+    {
+      "user_id": "c37dace1-59af-4004-a0b4-072990c5ed1c",
+      "spot_id": "11111111-1111-4111-8111-111111111104",
+      "created_at": "2026-12-26T13:37:12.130Z"
+    }
+  ]
+}
