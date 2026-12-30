@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import { existsSync } from 'node:fs';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import express from 'express';
@@ -9,7 +10,9 @@ import { createAuthRouter } from './routes/auth.js';
 import { createSpotsRouter } from './routes/spots.js';
 
 const PORT = Number(process.env.PORT || 4000);
-const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5173';
+// Comma-separated list. CLIENT_ORIGIN is the older name and still works.
+const CLIENT_URL =
+  process.env.CLIENT_URL || process.env.CLIENT_ORIGIN || 'http://localhost:5173';
 const DATABASE_URL = process.env.DATABASE_URL;
 const ML_SERVICE_URL = process.env.ML_SERVICE_URL;
 
@@ -18,8 +21,9 @@ async function bootstrap() {
   const app = express();
   const server = http.createServer(app);
 
-  const allowedOrigins = CLIENT_ORIGIN.split(',')
-    .map((o) => o.trim())
+  // Browsers send the Origin header without a trailing slash.
+  const allowedOrigins = CLIENT_URL.split(',')
+    .map((o) => o.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 
   const io = new SocketIOServer(server, {
@@ -57,10 +61,13 @@ async function bootstrap() {
 
   // In production the built web app is served from the same origin as the API.
   const clientDist = fileURLToPath(new URL('../../client/dist', import.meta.url));
-  app.use(express.static(clientDist));
-  app.get('*', (_req, res) => {
-    res.sendFile('index.html', { root: clientDist });
-  });
+  // Skipped when only server/ is deployed and the web app is hosted elsewhere.
+  if (existsSync(clientDist)) {
+    app.use(express.static(clientDist));
+    app.get('*', (_req, res) => {
+      res.sendFile('index.html', { root: clientDist });
+    });
+  }
 
   io.on('connection', (socket) => {
     io.emit('radar:count', { online: io.engine.clientsCount });
